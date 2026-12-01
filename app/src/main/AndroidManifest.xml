@@ -22,4 +22,4 @@
         </receiver>
         <service android:name=".CuacaUpdateService" android:exported="false" android:foregroundServiceType="location" />
     </application>
-</manifest><!-- ok -->
+</manifest>
