@@ -1,0 +1,6 @@
+<animated-vector xmlns:android="http://android.com" xmlns:aapt="http://android.com">
+<aapt:attr name="android:drawable"><vector android:width="48dp" android:height="48dp" android:viewportWidth="24" android:viewportHeight="24">
+<group android:name="sun" android:pivotX="12" android:pivotY="12"><path android:fillColor="#FFD54F" android:pathData="M12,7c-2.76,0 -5,2.24 -5,5s2.24,5 5,5 5,-2.24 5,-5 -2.24,-5 -5,-5zM12,2L14.39,5.42C13.65,5.15 12.84,5 12,5s-1.65,0.15 -2.39,0.42L12,2zM3.34,7l4.16,-0.35C6.94,7.4 6.5,8.32 6.26,9.34L3.34,7zM3.34,17l2.92,-2.34c0.24,1.02 0.68,1.94 1.24,2.69L3.34,17zM12,22l-2.39,-3.42C10.35,18.85 11.16,19 12,19s1.65,-0.15 2.39,-0.42L12,22zM20.66,17l-4.16,0.35c0.56,-0.75 1,-1.67 1.24,-2.69L20.66,17zM20.66,7l-2.92,2.34c-0.24,-1.02 -0.68,-1.94 -1.24,-2.69L20.66,7z"/></group>
+</vector></aapt:attr>
+<target android:name="sun"><aapt:attr name="android:animation"><objectAnimator android:propertyName="rotation" android:duration="8000" android:valueFrom="0" android:valueTo="360" android:repeatCount="infinite" android:interpolator="@android:anim/linear_interpolator"/></aapt:attr></target>
+</animated-vector>
